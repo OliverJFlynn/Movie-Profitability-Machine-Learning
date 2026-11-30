@@ -36,7 +36,12 @@ So a production company should weight a director's track record more heavily tha
 **Limitation:** "Director Box Office %" is built from box office figures, so it may leak some information about the outcome. Removing it and re-testing would be a good next step.
 
 ## Tools
-Python, pandas, NumPy, matplotlib, seaborn, scikit-learn, imbalanced-learn
+| Type | Tools |
+| :--- | :--- |
+| **Languages** | Python |
+| **Machine learning** | scikit-learn, imbalanced-learn |
+| **Data analysis & visualization** | pandas, NumPy, Matplotlib, Seaborn |
+
 
 ## Run it
 ```
